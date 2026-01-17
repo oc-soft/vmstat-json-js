@@ -1,0 +1,27 @@
+{
+  "name": "vmstat-json",
+  "version": "1.0.0",
+  "description": "convert vmstat text output to json format.",
+  "keywords": [
+    "json",
+    "converter"
+  ],
+  "license": "ISC",
+  "author": "Toshiyuki Ogawa <toshi@oc-soft.net>",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": "./dist/index.js",
+  "scripts": {
+    "dist-decl": "tsc -p tsconfig-dist.json --declaration --emitDeclarationOnly ",
+    "dist": "rollup -c",
+    "dist-es5": "rollup --config rollup-es5.config.js",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@jest/globals": "^30.2.0",
+    "@rollup/plugin-typescript": "^12.3.0",
+    "rollup": "^4.55.1",
+    "tcs": "^10.0.2",
+    "ts-jest": "^29.4.6"
+  }
+}

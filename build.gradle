@@ -1,0 +1,38 @@
+
+
+task distDecl(type: Exec) {
+    group = 'bundle'
+    description = 'create type declaration files.'
+    commandLine = 'npm'
+    args 'run', 'dist-decl'
+} 
+
+task dist(type: Exec) {
+    group = 'bundle'
+    description = 'bundle sources into single file'
+    commandLine = 'npm'
+    args 'run', 'dist'
+}
+
+task distEs5(type: Exec) {
+    group = 'bundle'
+    description = 'bundle sources into single file for ecma script 5'
+    commandLine = 'npm'
+    args 'run', 'dist-es5'
+}
+
+task test(type: Exec) {
+    group = 'test'
+    description = 'run unit test'
+    commandLine = 'npm'
+    args 'run', 'test'
+}
+
+
+task bundle {
+    group = 'bundle'
+    description = 'bundle javascript sources'
+    dependsOn dist, distDecl, distEs5
+}
+
+// vi: se ts=4 sw=4 et:

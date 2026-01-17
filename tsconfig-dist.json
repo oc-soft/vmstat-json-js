@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "moduleResolution" : "node",
+    "module": "esnext",
+    "target": "esnext",
+    "outDir": "dist"
+ },
+  "files" : [
+    "src/index.ts"
+  ] 
+}
